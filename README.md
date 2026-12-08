@@ -55,6 +55,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/lenin1911/leetcode-solutions/tree/master/0012-integer-to-roman) |
+| [0125-valid-palindrome](https://github.com/lenin1911/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/lenin1911/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/lenin1911/leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0389-find-the-difference](https://github.com/lenin1911/leetcode-solutions/tree/master/0389-find-the-difference) |
@@ -81,6 +82,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0011-container-with-most-water](https://github.com/lenin1911/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/lenin1911/leetcode-solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0125-valid-palindrome](https://github.com/lenin1911/leetcode-solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/lenin1911/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 ## Heap (Priority Queue)
 |  |
