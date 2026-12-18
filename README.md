@@ -20,6 +20,7 @@ My LeetCode solutions in Java
 | [0881-boats-to-save-people](https://github.com/lenin1911/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1748-sum-of-unique-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [2057-smallest-index-with-equal-value](https://github.com/lenin1911/leetcode-solutions/tree/master/2057-smallest-index-with-equal-value) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/lenin1911/leetcode-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3731-find-missing-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/3731-find-missing-elements) |
@@ -46,6 +47,7 @@ My LeetCode solutions in Java
 | [0389-find-the-difference](https://github.com/lenin1911/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0706-design-hashmap](https://github.com/lenin1911/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1748-sum-of-unique-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [3731-find-missing-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
@@ -105,6 +107,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1748-sum-of-unique-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 ## Math
 |  |
 | ------- |
