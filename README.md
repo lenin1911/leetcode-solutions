@@ -21,6 +21,7 @@ My LeetCode solutions in Java
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1748-sum-of-unique-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/lenin1911/leetcode-solutions/tree/master/2057-smallest-index-with-equal-value) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/lenin1911/leetcode-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3731-find-missing-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/3731-find-missing-elements) |
@@ -69,6 +70,7 @@ My LeetCode solutions in Java
 | [0345-reverse-vowels-of-a-string](https://github.com/lenin1911/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/lenin1911/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/lenin1911/leetcode-solutions/tree/master/0392-is-subsequence) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Linked List
 |  |
 | ------- |
@@ -99,6 +101,7 @@ My LeetCode solutions in Java
 | [0392-is-subsequence](https://github.com/lenin1911/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0633-sum-of-square-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
 | [0881-boats-to-save-people](https://github.com/lenin1911/leetcode-solutions/tree/master/0881-boats-to-save-people) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
