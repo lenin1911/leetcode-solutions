@@ -23,6 +23,7 @@ My LeetCode solutions in Java
 | [1748-sum-of-unique-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/lenin1911/leetcode-solutions/tree/master/2057-smallest-index-with-equal-value) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/lenin1911/leetcode-solutions/tree/master/2255-count-prefixes-of-a-given-string) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/lenin1911/leetcode-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3731-find-missing-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/3731-find-missing-elements) |
 ## Binary Search
@@ -71,6 +72,7 @@ My LeetCode solutions in Java
 | [0389-find-the-difference](https://github.com/lenin1911/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/lenin1911/leetcode-solutions/tree/master/0392-is-subsequence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/lenin1911/leetcode-solutions/tree/master/2255-count-prefixes-of-a-given-string) |
 ## Linked List
 |  |
 | ------- |
