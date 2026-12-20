@@ -25,6 +25,7 @@ My LeetCode solutions in Java
 | [2057-smallest-index-with-equal-value](https://github.com/lenin1911/leetcode-solutions/tree/master/2057-smallest-index-with-equal-value) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/lenin1911/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/lenin1911/leetcode-solutions/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2404-most-frequent-even-element](https://github.com/lenin1911/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/lenin1911/leetcode-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3731-find-missing-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/3731-find-missing-elements) |
 ## Binary Search
@@ -51,6 +52,7 @@ My LeetCode solutions in Java
 | [0706-design-hashmap](https://github.com/lenin1911/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1748-sum-of-unique-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
+| [2404-most-frequent-even-element](https://github.com/lenin1911/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
 | [3731-find-missing-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/3731-find-missing-elements) |
 ## Sorting
 |  |
@@ -117,6 +119,7 @@ My LeetCode solutions in Java
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1748-sum-of-unique-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
+| [2404-most-frequent-even-element](https://github.com/lenin1911/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
 ## Math
 |  |
 | ------- |
