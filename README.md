@@ -28,6 +28,7 @@ My LeetCode solutions in Java
 | [2404-most-frequent-even-element](https://github.com/lenin1911/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/lenin1911/leetcode-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3731-find-missing-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/3731-find-missing-elements) |
+| [3843-first-element-with-unique-frequency](https://github.com/lenin1911/leetcode-solutions/tree/master/3843-first-element-with-unique-frequency) |
 ## Binary Search
 |  |
 | ------- |
@@ -55,6 +56,7 @@ My LeetCode solutions in Java
 | [1748-sum-of-unique-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [2404-most-frequent-even-element](https://github.com/lenin1911/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
 | [3731-find-missing-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/3731-find-missing-elements) |
+| [3843-first-element-with-unique-frequency](https://github.com/lenin1911/leetcode-solutions/tree/master/3843-first-element-with-unique-frequency) |
 ## Sorting
 |  |
 | ------- |
@@ -122,6 +124,7 @@ My LeetCode solutions in Java
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1748-sum-of-unique-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [2404-most-frequent-even-element](https://github.com/lenin1911/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
+| [3843-first-element-with-unique-frequency](https://github.com/lenin1911/leetcode-solutions/tree/master/3843-first-element-with-unique-frequency) |
 ## Math
 |  |
 | ------- |
