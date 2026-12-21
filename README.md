@@ -50,6 +50,7 @@ My LeetCode solutions in Java
 | [0217-contains-duplicate](https://github.com/lenin1911/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/lenin1911/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0706-design-hashmap](https://github.com/lenin1911/leetcode-solutions/tree/master/0706-design-hashmap) |
+| [0771-jewels-and-stones](https://github.com/lenin1911/leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1748-sum-of-unique-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/1748-sum-of-unique-elements) |
 | [2404-most-frequent-even-element](https://github.com/lenin1911/leetcode-solutions/tree/master/2404-most-frequent-even-element) |
@@ -74,6 +75,7 @@ My LeetCode solutions in Java
 | [0345-reverse-vowels-of-a-string](https://github.com/lenin1911/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0389-find-the-difference](https://github.com/lenin1911/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/lenin1911/leetcode-solutions/tree/master/0392-is-subsequence) |
+| [0771-jewels-and-stones](https://github.com/lenin1911/leetcode-solutions/tree/master/0771-jewels-and-stones) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/lenin1911/leetcode-solutions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/lenin1911/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
