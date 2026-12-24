@@ -146,6 +146,7 @@ My LeetCode solutions in Java
 | [0012-integer-to-roman](https://github.com/lenin1911/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0070-climbing-stairs](https://github.com/lenin1911/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/lenin1911/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/lenin1911/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
 | [0633-sum-of-square-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/lenin1911/leetcode-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -209,4 +210,8 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/lenin1911/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/lenin1911/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
