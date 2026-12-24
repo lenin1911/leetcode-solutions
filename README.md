@@ -74,6 +74,7 @@ My LeetCode solutions in Java
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/lenin1911/leetcode-solutions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [3731-find-missing-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/3731-find-missing-elements) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/lenin1911/leetcode-solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## String
 |  |
 | ------- |
@@ -90,6 +91,7 @@ My LeetCode solutions in Java
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/lenin1911/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/lenin1911/leetcode-solutions/tree/master/2255-count-prefixes-of-a-given-string) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/lenin1911/leetcode-solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Linked List
 |  |
 | ------- |
@@ -125,6 +127,7 @@ My LeetCode solutions in Java
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/lenin1911/leetcode-solutions/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/lenin1911/leetcode-solutions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/lenin1911/leetcode-solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
