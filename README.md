@@ -155,6 +155,7 @@ My LeetCode solutions in Java
 | [0319-bulb-switcher](https://github.com/lenin1911/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/lenin1911/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
 | [0633-sum-of-square-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
+| [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/lenin1911/leetcode-solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/lenin1911/leetcode-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/lenin1911/leetcode-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/lenin1911/leetcode-solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -224,4 +225,8 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/lenin1911/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
+## Simulation
+|  |
+| ------- |
+| [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/lenin1911/leetcode-solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 <!---LeetCode Topics End-->
