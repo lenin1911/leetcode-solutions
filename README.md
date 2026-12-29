@@ -81,6 +81,7 @@ My LeetCode solutions in Java
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/lenin1911/leetcode-solutions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
+| [2785-sort-vowels-in-a-string](https://github.com/lenin1911/leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
 | [3731-find-missing-elements](https://github.com/lenin1911/leetcode-solutions/tree/master/3731-find-missing-elements) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/lenin1911/leetcode-solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## String
@@ -101,6 +102,7 @@ My LeetCode solutions in Java
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/lenin1911/leetcode-solutions/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/lenin1911/leetcode-solutions/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2785-sort-vowels-in-a-string](https://github.com/lenin1911/leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/lenin1911/leetcode-solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 ## Linked List
 |  |
