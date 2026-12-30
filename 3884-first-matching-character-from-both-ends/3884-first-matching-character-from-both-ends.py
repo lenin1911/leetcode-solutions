@@ -2,7 +2,6 @@ class Solution:
     def firstMatchingIndex(self, s: str) -> int:
         i=0
         j=len(s)-1
-        k=len(s)
         while i<=j:
             if s[i]==s[j]:
                 return i
