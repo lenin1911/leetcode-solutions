@@ -26,6 +26,7 @@ My LeetCode solutions in Java
 | [0628-maximum-product-of-three-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0706-design-hashmap](https://github.com/lenin1911/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0881-boats-to-save-people](https://github.com/lenin1911/leetcode-solutions/tree/master/0881-boats-to-save-people) |
+| [0918-maximum-sum-circular-subarray](https://github.com/lenin1911/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/lenin1911/leetcode-solutions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
@@ -54,6 +55,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/lenin1911/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/lenin1911/leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0918-maximum-sum-circular-subarray](https://github.com/lenin1911/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Hash Table
 |  |
 | ------- |
@@ -202,6 +204,7 @@ My LeetCode solutions in Java
 | [0070-climbing-stairs](https://github.com/lenin1911/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/lenin1911/leetcode-solutions/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/lenin1911/leetcode-solutions/tree/master/0392-is-subsequence) |
+| [0918-maximum-sum-circular-subarray](https://github.com/lenin1911/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Memoization
 |  |
 | ------- |
@@ -255,4 +258,9 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/lenin1911/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0918-maximum-sum-circular-subarray](https://github.com/lenin1911/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/lenin1911/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
