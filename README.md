@@ -15,6 +15,7 @@ My LeetCode solutions in Java
 | [0049-group-anagrams](https://github.com/lenin1911/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/lenin1911/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/lenin1911/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/lenin1911/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/lenin1911/leetcode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/lenin1911/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/lenin1911/leetcode-solutions/tree/master/0136-single-number) |
@@ -81,6 +82,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0018-4sum](https://github.com/lenin1911/leetcode-solutions/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/lenin1911/leetcode-solutions/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/lenin1911/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/lenin1911/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/lenin1911/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -138,6 +140,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0011-container-with-most-water](https://github.com/lenin1911/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/lenin1911/leetcode-solutions/tree/master/0018-4sum) |
+| [0075-sort-colors](https://github.com/lenin1911/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/lenin1911/leetcode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/lenin1911/leetcode-solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0125-valid-palindrome](https://github.com/lenin1911/leetcode-solutions/tree/master/0125-valid-palindrome) |
@@ -263,4 +266,12 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/lenin1911/leetcode-solutions/tree/master/0918-maximum-sum-circular-subarray) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/lenin1911/leetcode-solutions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/lenin1911/leetcode-solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
