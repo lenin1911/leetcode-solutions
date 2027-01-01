@@ -23,6 +23,7 @@ My LeetCode solutions in Java
 | [0189-rotate-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/lenin1911/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0628-maximum-product-of-three-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0706-design-hashmap](https://github.com/lenin1911/leetcode-solutions/tree/master/0706-design-hashmap) |
 | [0881-boats-to-save-people](https://github.com/lenin1911/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -81,6 +82,7 @@ My LeetCode solutions in Java
 | [0217-contains-duplicate](https://github.com/lenin1911/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0389-find-the-difference](https://github.com/lenin1911/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0628-maximum-product-of-three-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0881-boats-to-save-people](https://github.com/lenin1911/leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/lenin1911/leetcode-solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -172,6 +174,7 @@ My LeetCode solutions in Java
 | [0189-rotate-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/lenin1911/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/lenin1911/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
+| [0628-maximum-product-of-three-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/lenin1911/leetcode-solutions/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/lenin1911/leetcode-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
