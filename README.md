@@ -10,6 +10,7 @@ My LeetCode solutions in Java
 | [0004-median-of-two-sorted-arrays](https://github.com/lenin1911/leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/lenin1911/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/lenin1911/leetcode-solutions/tree/master/0018-4sum) |
+| [0031-next-permutation](https://github.com/lenin1911/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/lenin1911/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/lenin1911/leetcode-solutions/tree/master/0049-group-anagrams) |
@@ -140,6 +141,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0011-container-with-most-water](https://github.com/lenin1911/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/lenin1911/leetcode-solutions/tree/master/0018-4sum) |
+| [0031-next-permutation](https://github.com/lenin1911/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/lenin1911/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/lenin1911/leetcode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/lenin1911/leetcode-solutions/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
