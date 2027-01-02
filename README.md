@@ -24,6 +24,7 @@ My LeetCode solutions in Java
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/lenin1911/leetcode-solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0189-rotate-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/lenin1911/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/lenin1911/leetcode-solutions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0706-design-hashmap](https://github.com/lenin1911/leetcode-solutions/tree/master/0706-design-hashmap) |
@@ -50,6 +51,7 @@ My LeetCode solutions in Java
 | [0035-search-insert-position](https://github.com/lenin1911/leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/lenin1911/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/lenin1911/leetcode-solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0268-missing-number](https://github.com/lenin1911/leetcode-solutions/tree/master/0268-missing-number) |
 | [0633-sum-of-square-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0633-sum-of-square-numbers) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/lenin1911/leetcode-solutions/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 ## Divide and Conquer
@@ -67,6 +69,7 @@ My LeetCode solutions in Java
 | [0128-longest-consecutive-sequence](https://github.com/lenin1911/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0205-isomorphic-strings](https://github.com/lenin1911/leetcode-solutions/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/lenin1911/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/lenin1911/leetcode-solutions/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/lenin1911/leetcode-solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/lenin1911/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -86,6 +89,7 @@ My LeetCode solutions in Java
 | [0049-group-anagrams](https://github.com/lenin1911/leetcode-solutions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/lenin1911/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/lenin1911/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/lenin1911/leetcode-solutions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/lenin1911/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -181,6 +185,7 @@ My LeetCode solutions in Java
 | [0012-integer-to-roman](https://github.com/lenin1911/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0070-climbing-stairs](https://github.com/lenin1911/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/lenin1911/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/lenin1911/leetcode-solutions/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/lenin1911/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/lenin1911/leetcode-solutions/tree/master/0365-water-and-jug-problem) |
 | [0628-maximum-product-of-three-numbers](https://github.com/lenin1911/leetcode-solutions/tree/master/0628-maximum-product-of-three-numbers) |
@@ -193,6 +198,7 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [0136-single-number](https://github.com/lenin1911/leetcode-solutions/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/lenin1911/leetcode-solutions/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/lenin1911/leetcode-solutions/tree/master/0389-find-the-difference) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/lenin1911/leetcode-solutions/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Enumeration
